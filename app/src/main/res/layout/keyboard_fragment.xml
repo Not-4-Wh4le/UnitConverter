@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <GridLayout
+        android:id="@+id/btnRoots"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="5">
+        <Button
+            android:id="@+id/button7"
+            android:text="7"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button8"
+            android:text="8"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button9"
+            android:text="9"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button4"
+            android:text="4"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button5"
+            android:text="5"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button6"
+            android:text="6"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button1"
+            android:text="1"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button2"
+            android:text="2"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button3"
+            android:text="3"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/buttonDot"
+            android:text="."
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/button0"
+            android:text="0"
+            style="@style/KeyboardButtonStyle"/>
+
+        <Button
+            android:id="@+id/buttonDelete"
+            android:text="⌫"
+            style="@style/KeyboardButtonStyle"/>
+        <Button
+            android:text=""
+            android:visibility="invisible"
+            style="@style/KeyboardButtonStyle"
+            />
+        <Button
+            android:id="@+id/buttonClear"
+            android:text="C"
+            style="@style/KeyboardButtonStyle"
+            />
+
+    </GridLayout>
+
+</LinearLayout>
